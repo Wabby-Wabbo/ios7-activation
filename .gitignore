@@ -1,0 +1,14 @@
+﻿__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+Thumbs.db
+*.log
+pylibs/
+wheels/
+_pipcache/
+_tmp/
+_tmp2/
+_tmp3/
+.pytest_cache/
+.mypy_cache/

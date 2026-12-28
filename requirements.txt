@@ -1,0 +1,10 @@
+# 注意：本项目的依赖已经解包在 ../vendor/ 里，正常使用不需要 pip 安装。
+# 只有在你需要升级/补齐依赖时，才参考下面的版本（tools/vendor_deps.py 会自动下载）：
+#
+# paramiko==5.1.0
+# cryptography==51.0.1
+# bcrypt==3.2.0
+# PyNaCl==1.6.2
+# cffi==2.1.1
+# pycparser==3.12
+# invoke==3.0.3

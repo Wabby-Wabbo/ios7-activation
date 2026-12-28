@@ -1,0 +1,13 @@
+{
+    "patches":
+    [
+        {
+            "patternBytes": "29 46 32 46 ff f7 cc fd 00 21 00 28",
+            "patchBytes": "00 20 18 60",
+            "patchOffset": "4",
+            "secondMatchCorrelation": "1.0",
+            "adjustedSecondMatchCorrelation": "1.0",
+            "comment": "iBSS Signature Check"
+        }
+    ]
+}
